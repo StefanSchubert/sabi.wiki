@@ -18,4 +18,4 @@
 
 # 2.3 Conventions 
 
-* * Project and documentation language (wiki and source code) must be in english.
+* Project and documentation language (wiki and source code) must be in english.
