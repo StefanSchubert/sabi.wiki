@@ -2,7 +2,7 @@
 
 [width="80%",options="header"]
 |==============================
-| ID |
+| ID | Description
 | TC-1 | Java EE Standards for backend (Spring, JPA) deployable on apache tomecat
 | TC-2 | Using a RDBMS for the backend (like MySQL, MariaDB, ...) 
 | TC-3 | Project must be build with MAVEN
