@@ -1,0 +1,37 @@
+# 1.1 Requirements Overview 
+
+## sabi
+Seawater Aquarium Business Intelligence (sabi) aims to gain insights from aquarium hobbyist for aquarium hobbyist according seawater measures.
+
+## Vision
+
+In seawater forums, wikis, books we got advice on the regular values (max,min) of the important mineral levels and so on. Some things we fully understand, while on others we have just a lot of guesses about the impact, but often it stays a guess, as the complete system is very complex. I was wondering, if we will be able to gain some more insights if we start to share our measurement data and placing some business intelligence style reporting on top of it. This should enable us to to answer some questions like:
+
+How often do all measure the KH-Value, when not using the Balling method?
+Is there a thing in common when Alveoproa dies (are there similar PO4 levels)?
+There must be quite a lot of interesting questions, especially in the field of aquaristic forensics.
+
+So this is the project to build a platform, which helps to answer them.
+
+# 1.2 Quality Goals  
+
+[width="80%",options="header"]
+|=========================================================
+| Prio | Goal | Concreate scenario | Possible solution(s)
+| 1 | Maintainability | As I believe that once ignited, sabi may grow up with loads of additional use cases, the project should stay open for other interested developers at github. For being able to work as a team the architectural structure must be sufficiently documented and being transparent to everyone | Using Arc42
+| 2 | Security | Sensible (personal) data such as user passwords must be safe | Enforcing a password policy, Store only encrypted passwords.
+| 3 | Flexibility | It should be possible for everyone to develop a GUI for sabi without the need of deploying an own backend. | Provide the backend API accessible to everyone. Providing the sabi backend as REST service. Provide a runtime view (sequence diagram) of the initial registration process.
+|=========================================================
+<td>1</td>
+<td>LowCost</td>
+<td>As long as there is no sponsoring for the platform, the technical solution must stick to low or better no-cost technology stack.</td>
+</tr>
+
+# 1.3 Stakeholders
+
+[width="80%",options="header"]
+|=========================================================
+| Role | Goal, Intention
+| Project Sponsor | I (Stefan Schubert) simply want to store my seawater measurements and hope to collect data from as many users a possible for being able to set BI on top of it as semi scientific approach to gain insights and share knowledge between the users.
+| Sabi user | Having a convinient way to store and display data of the seawater tank in a modern mobile fashion way.
+|=========================================================
