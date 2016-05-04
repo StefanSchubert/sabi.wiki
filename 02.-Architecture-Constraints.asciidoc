@@ -14,6 +14,7 @@
 |==============================
 | ID | Description 
 | OC-1 | Low-Budget: As long as there is no sponsoring for the platform, the technical solution must stick to low or better no-cost technology stack. (this is almost a temporary quality goal)
+| OC-2 | Using Githubs infrastructure for issue tracking and arc42 documentation (this wiki).
 |==============================
 
 # 2.3 Conventions 
