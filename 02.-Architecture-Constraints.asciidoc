@@ -1,0 +1,21 @@
+# 2.1 Technical Constraints
+
+[width="80%",options="header"]
+|==============================
+| ID |
+| TC-1 | Java EE Standards for backend (Spring, JPA) deployable on apache tomecat
+| TC-2 | Using a RDBMS for the backend (like MySQL, MariaDB, ...) 
+| TC-3 | Project must be build with MAVEN
+|==============================
+
+# 2.2 Organizational Constraints 
+
+[width="80%",options="header"]
+|==============================
+| ID | Description 
+| OC-1 | Low-Budget: As long as there is no sponsoring for the platform, the technical solution must stick to low or better no-cost technology stack. (this is almost a temporary quality goal)
+|==============================
+
+# 2.3 Conventions 
+
+* * Project and documentation language (wiki and source code) must be in english.
