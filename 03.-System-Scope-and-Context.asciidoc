@@ -1,0 +1,6 @@
+# 3.1 Business Context 
+
+image::https://github.com/StefanSchubert/sabi/blob/master/sabi-parent/sabi-server/UML/UseCases_Sabi.png[Major Use Cases]
+
+# 3.2 Technical Context 
+# 3.3 External Interfaces
