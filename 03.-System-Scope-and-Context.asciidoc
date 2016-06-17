@@ -1,8 +1,8 @@
 # 3.1 Business Context 
 
-image::https://github.com/StefanSchubert/sabi/blob/master/sabi-parent/sabi-server/UML/Comp_Level0_Sabi_Context.png[Overview]
+image::https://github.com/StefanSchubert/sabi/tree/master/sabi-parent/sabi-server/UML/3.1_BusinessContext/Comp_Level0_Sabi_Context.png[Overview]
 
-image::https://github.com/StefanSchubert/sabi/blob/master/sabi-parent/sabi-server/UML/UseCases_Sabi.png[Major Use Cases]
+image::https://github.com/StefanSchubert/sabi/tree/master/sabi-parent/sabi-server/UML/3.1_BusinessContext/UseCases_Sabi.png[Major Use Cases]
 
 There are no other systems envolved. The only interface to consider is the one provided by the backend. Which will be used by possible clients.  
 
