@@ -1,0 +1,1 @@
+In case you want to know: The diagrams were generated with plantuml. All diagrams (source code) have been checked in, just have a look into the _sabi-parent/sabi-server/UML_ directory.
