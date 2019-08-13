@@ -1,1 +1,1 @@
-In case you want to know: All diagrams were generated with plantuml. The diagrams source code has been checked in, just have a look into the _sabi-parent/sabi-server/UML_ directory.
+In case you want to know: All diagrams were generated with plantuml. The diagrams source code has been checked in, just have a look into the _sabi-server/UML_ directory.
