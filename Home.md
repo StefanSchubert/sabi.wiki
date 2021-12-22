@@ -5,7 +5,7 @@ Seawater Aquarium Business Intelligence (sabi) aims to gain insights from aquari
 
 This wiki is thought for developers who are going to support this project and (mainly) for me to stay focused when returning to the project after being weeks off - since this starts as a hobby (besides wife and kids ;-))
 
-So what you will find here is the architecture documentation of this project based upon the free [arc42-template](https://github.com/arc42/arc42-template) which is also available here on github  (Thanks goes to Dr. Gernot Starke for providing it).
+So what you will find here is the architecture documentation of this project based upon the free [arc42-template](https://github.com/arc42/arc42-template) which is also available here on GitHub  (Thanks goes to Dr. Gernot Starke for providing it).
 
 Cheers,
 
